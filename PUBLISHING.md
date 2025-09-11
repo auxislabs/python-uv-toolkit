@@ -66,6 +66,17 @@ git tag v1.0.0
 git push origin master --tags
 ```
 
+### 6. Create GitHub Release
+```bash
+# Automated release (recommended)
+./create-github-release.sh
+
+# Manual release
+gh release create v1.0.0 python-uv-toolkit-1.0.0.vsix --title "Release Title"
+```
+
+**📋 For detailed GitHub release workflow, see [GITHUB-RELEASES.md](GITHUB-RELEASES.md)**
+
 ## 📊 Published Locations
 
 - **VS Code**: https://marketplace.visualstudio.com/items?itemName=AuxisLabs.python-uv-toolkit
