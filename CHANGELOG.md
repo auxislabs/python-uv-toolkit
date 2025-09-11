@@ -4,10 +4,20 @@ All notable changes to the "Python UV Toolkit" extension will be documented in t
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.0.2] - 2024-09-11
+
+### 🔧 Fixed
+- **Publisher Name**: Reverted publisher back to "AuxisLabs" for proper branding
+- **Documentation**: Clarified that verification warning requires namespace ownership, not publisher name matching
+
+### 📋 Note
+- To remove verification warning: Claim ownership of "AuxisLabs" namespace via GitHub issue at eclipse/open-vsx.org
+- Extension functions perfectly regardless of verification status
+
 ## [1.0.1] - 2024-09-11
 
 ### 🔧 Fixed
-- **Publisher Verification**: Updated publisher name to match Open VSX account (removes verification warning)
+- **Publisher Verification**: Updated publisher name (later reverted in 1.0.2)
 
 ## [1.0.0] - 2024-09-11
 
