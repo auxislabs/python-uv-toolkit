@@ -1,0 +1,17 @@
+🚀 Hey team! Our Python UV Toolkit extension is LIVE!
+
+📦 Install in VS Code/Cursor:
+• Extensions → Search "Python UV Toolkit" → Install
+• Publisher: AuxisLabs
+
+⚡ What it does:
+• Right-click .py files → instant UV commands (uv run, uv run -m)
+• Smart module detection & project root discovery
+• Panel toggle for cleaner workspace
+
+🔗 Can't find it? Manual install: https://github.com/auxislabs/python-uv-toolkit/releases
+
+Perfect for our UV-based Python projects! 🐍
+
+Questions? Check the README or ping me!
+

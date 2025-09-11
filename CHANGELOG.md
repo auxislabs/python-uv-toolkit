@@ -4,6 +4,11 @@ All notable changes to the "Python UV Toolkit" extension will be documented in t
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.0.1] - 2024-09-11
+
+### 🔧 Fixed
+- **Publisher Verification**: Updated publisher name to match Open VSX account (removes verification warning)
+
 ## [1.0.0] - 2024-09-11
 
 ### 🎉 First Official Release
