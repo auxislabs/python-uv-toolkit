@@ -88,9 +88,17 @@ myproject/
 3. Search for **"python-uv-toolkit"**
 4. Click **Install**
 
-### Manual Installation
+### For Cursor Users
+1. **Option A**: Search "Python UV Toolkit" in Cursor Extensions
+2. **Option B**: Manual installation:
+   - Download the [latest .vsix file](https://marketplace.visualstudio.com/items?itemName=AuxisLabs.python-uv-toolkit)
+   - Open Cursor → Command Palette (`Cmd+Shift+P`)
+   - Type: `Extensions: Install from VSIX...`
+   - Select the downloaded file
+
+### Manual Installation (VS Code/Cursor)
 1. Download the `.vsix` file
-2. Open VS Code
+2. Open VS Code or Cursor
 3. Run `Extensions: Install from VSIX...` command
 4. Select the downloaded file
 
@@ -135,23 +143,12 @@ This extension is designed for Python developers who use UV for package manageme
 
 ---
 
-## Following extension guidelines
+## 🤝 Contributing
 
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
+This extension is designed for Python developers who use UV for package management. Feedback and suggestions are welcome!
 
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
+### For Developers
+- **Publishing Guide**: See [PUBLISHING.md](PUBLISHING.md) for release workflow
+- **Extension Guidelines**: [VS Code Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
 
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+**Enjoy using Python UV Toolkit!** 🚀

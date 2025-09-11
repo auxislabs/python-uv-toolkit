@@ -2,8 +2,9 @@
   "name": "python-uv-toolkit",
   "displayName": "Python UV Toolkit",
   "description": "A comprehensive toolkit for Python development with UV package manager and panel management.",
-  "version": "0.0.3",
+  "version": "1.0.0",
   "publisher": "AuxisLabs",
+  "icon": "resources/icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/auxis-labs/python-uv-toolkit.git"
